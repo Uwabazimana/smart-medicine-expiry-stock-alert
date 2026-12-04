@@ -1,3 +1,4 @@
 backups/*.sql
 .env
 logs/*
+config/db.local.php
