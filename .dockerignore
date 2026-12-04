@@ -1,0 +1,8 @@
+
+.git
+.env
+backups/
+logs/
+config/db.local.php
+Screenshots/
+evidence/
