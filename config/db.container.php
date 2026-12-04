@@ -1,4 +1,3 @@
-
 <?php
 
 $host = getenv('DB_HOST') ?: 'db';
@@ -19,5 +18,3 @@ try {
     error_log("Database connection failed: " . $e->getMessage());
     die("Database connection failed. Please check Docker database settings.");
 }
-
-?>
